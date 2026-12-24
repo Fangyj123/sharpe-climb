@@ -9,7 +9,7 @@ import { SYMBOLS } from './universe.js';
 const { cos, exp, log, max, min, sin, sqrt, PI } = Math;
 const M = SYMBOLS.length;
 const HOURS = 2048; // longest prefix kept, twelve weeks
-const MARKET = { shock: 0.105, keep: 0.855, square: 1 }; // GARCH weights and the mean of the squared shock
+const MARKET = { shock: 0.105, keep: 0.855, square: 1.1 }; // GARCH weights and the mean of the squared shock
 const OWN = { shock: 0.07, keep: 0.877, square: 1.27 };
 const SHOCK_CAP = 14;
 const BETA_START = [0.5, 1.36, 0.9, 1.24, 1.19, 0.9, 0.7, 1.21];
